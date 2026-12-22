@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dennis Mokaya Web Development — responsive websites, business websites and digital solutions.">
+  <title>Dennis Mokaya | Web Development</title>
+  <style>
+    :root{--ink:#14243b;--muted:#627187;--blue:#2463eb;--cyan:#21b6c7;--paper:#f5f8fc;--line:#e3eaf3}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;font-size:1.05rem;letter-spacing:-.4px}.brand span{color:var(--blue)}
+    .links{display:flex;gap:25px;align-items:center;font-size:.92rem;color:#41516a}.links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:white;padding:12px 19px;border-radius:9px;font-weight:700;box-shadow:0 8px 20px #2463eb25}
+    .btn:hover{background:#174ec7}.btn.outline{background:white;color:var(--blue);border:1px solid #cbd9f4;box-shadow:none}
+    .hero{background:radial-gradient(circle at 85% 20%,#d8f5f6 0,transparent 28%),linear-gradient(135deg,#f5f8ff,#fff 65%);padding:94px 0 82px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}
+    .eyebrow{display:inline-block;color:#1558d6;background:#eaf1ff;padding:7px 12px;border-radius:30px;font-weight:700;font-size:.8rem;letter-spacing:.3px}
+    h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.05;letter-spacing:-2.5px;margin:20px 0}
+    h1 span{color:var(--blue)}.lead{font-size:1.12rem;color:var(--muted);max-width:610px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .visual{background:linear-gradient(145deg,#14243b,#233e66);border-radius:22px;padding:24px;color:white;box-shadow:0 25px 60px #14243b25;transform:rotate(1deg)}
+    .window{background:#fff;border-radius:13px;overflow:hidden;color:var(--ink)}
+    .window-top{height:34px;background:#edf2f8;display:flex;align-items:center;padding:0 13px;gap:6px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#b9c6d7}
+    .mock{padding:20px}.mockbar{height:9px;background:#e7edf7;border-radius:5px;width:45%;margin-bottom:18px}
+    .mockhero{background:linear-gradient(120deg,#eaf1ff,#e5fbfa);padding:20px;border-radius:9px}
+    .mockhero b{display:block;font-size:1.15rem;line-height:1.2;max-width:210px}.mockhero small{display:block;color:#64748b;margin-top:9px}
+    .mockcards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    .mockcards i{height:58px;background:#f0f4fa;border-radius:7px}
+    section{padding:78px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}
+    h2{font-size:clamp(1.9rem,4vw,2.65rem);letter-spacing:-1px;line-height:1.15;margin:0 0 12px}
+    .section-head p,.muted{color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:25px;border:1px solid var(--line);border-radius:15px;background:white}
+    .ico{width:42px;height:42px;border-radius:11px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-size:1.25rem;margin-bottom:16px}
+    .card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .work{background:var(--paper)}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .project{border:1px solid var(--line);background:#fff;border-radius:15px;overflow:hidden}
+    .project-art{height:175px;padding:22px;background:linear-gradient(135deg,#e7efff,#dff8f5);display:flex;align-items:end}
+    .project-art.alt{background:linear-gradient(135deg,#f1eaff,#e7efff)}
+    .project-art span{background:#fff;padding:12px 15px;border-radius:9px;font-weight:800;box-shadow:0 5px 20px #1b315015}
+    .project-body{padding:20px}.project-body h3{margin:0 0 6px}.project-body p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}
+    .about-panel{background:linear-gradient(145deg,#14243b,#2463eb);color:#fff;border-radius:18px;padding:30px}
+    .about-panel strong{font-size:2rem;display:block}.about-panel p{color:#dbe7ff}
+    .contact{background:#14243b;color:#fff}.contact .section-head p{color:#bdc9da}
+    .contact-box{max-width:760px;margin:auto;text-align:center}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .contact .btn.outline{background:transparent;color:#fff;border-color:#65758d}
+    footer{padding:23px 0;background:#0d192a;color:#aebbd0;font-size:.88rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.visual{max-width:520px}.services{grid-template-columns:1fr 1fr}.links{gap:13px}.links a:not(.btn){display:none}}
+    @media(max-width:560px){.hero{padding:65px 0}.services,.projects{grid-template-columns:1fr}section{padding:60px 0}nav{height:64px}.brand{font-size:.95rem}.links .btn{padding:9px 12px;font-size:.82rem}h1{letter-spacing:-1.5px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">DENNIS <span>MOKAYA</span></a>
+  <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a class="btn" href="#contact">Let's talk</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><span class="eyebrow">WEB DEVELOPMENT & DIGITAL SOLUTIONS</span>
+    <h1>Building digital experiences that <span>move business forward.</span></h1>
+    <p class="lead">I help businesses establish a professional online presence with clean, responsive websites designed to make their services clear and help customers take action.</p>
+    <div class="actions"><a class="btn" href="#contact">Start a project</a><a class="btn outline" href="#work">Explore sample work</a></div>
+  </div>
+  <div class="visual" aria-label="Illustration of a responsive business website">
+    <div class="window"><div class="window-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="mock">
+      <div class="mockbar"></div><div class="mockhero"><b>Your business, online and ready to grow.</b><small>Clear design. Helpful information. Better connections.</small></div>
+      <div class="mockcards"><i></i><i></i><i></i></div>
+    </div></div>
+    <p style="margin:15px 3px 0;font-size:.86rem;color:#dbe7ff">Responsive design · Modern layout · User-focused</p>
+  </div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><h2>Web solutions for growing businesses</h2><p>From a simple online presence to a complete business website, I focus on practical design and a smooth visitor experience.</p></div>
+  <div class="services">
+    <article class="card"><div class="ico">▣</div><h3>Business websites</h3><p>Professional websites that introduce your company, explain what you do and make it easy for customers to reach you.</p></article>
+    <article class="card"><div class="ico">◇</div><h3>Landing pages</h3><p>Focused pages for services, campaigns and products, with clear content and calls to action.</p></article>
+    <article class="card"><div class="ico">⌘</div><h3>Website redesign</h3><p>Refresh an existing website with a cleaner layout, improved mobile experience and clearer navigation.</p></article>
+    <article class="card"><div class="ico">▤</div><h3>Portfolio websites</h3><p>Personal and professional portfolios that present skills, projects and contact information.</p></article>
+    <article class="card"><div class="ico">◎</div><h3>Responsive development</h3><p>Layouts designed to work across phones, tablets and desktop screens.</p></article>
+    <article class="card"><div class="ico">✉</div><h3>Contact integration</h3><p>Convenient contact links and enquiry pathways that help visitors connect with your business.</p></article>
+  </div>
+</div></section>
+<section class="work" id="work"><div class="wrap"><div class="section-head"><h2>Selected demonstration concepts</h2><p>Examples of website directions that can be tailored to a client's brand, services and goals.</p></div>
+  <div class="projects">
+    <article class="project"><div class="project-art"><span>ACCOUNTING & BUSINESS</span></div><div class="project-body"><h3>Professional services website</h3><p>A corporate-style concept for an accounting, consultancy or professional services firm, with service pages and enquiry pathways.</p></div></article>
+    <article class="project"><div class="project-art alt"><span>ONLINE STORE</span></div><div class="project-body"><h3>Product and e-commerce concept</h3><p>A clean product showcase concept with room for categories, product details and a customer shopping journey.</p></div></article>
+  </div>
+  <p class="muted" style="text-align:center;font-size:.85rem;margin-top:18px">These are demonstration concepts, not commissioned client projects. Features such as payments, databases and message delivery require additional integration.</p>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-panel"><strong>Let's build<br>something useful.</strong><p>Thoughtful design, clear communication and a focus on what your business needs.</p></div>
+  <div><span class="eyebrow">ABOUT</span><h2 style="margin-top:16px">Hi, I'm Dennis Mokaya.</h2><p class="muted">I'm a web development enthusiast focused on creating accessible, responsive and practical websites for businesses and individuals. I enjoy turning ideas into clear digital experiences and continually improving my development skills.</p><p class="muted">Have an idea for a website? Let's discuss the purpose, content and features needed to bring it online.</p></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-box"><div class="section-head"><h2>Have a project in mind?</h2><p>Tell me what you would like your website to achieve. We can discuss the right approach for your business.</p></div>
+  <div class="contact-actions"><a class="btn" href="https://wa.me/254713279744?text=Hello%20Dennis%2C%20I%27d%20like%20to%20discuss%20a%20website%20project.">Chat on WhatsApp</a><a class="btn outline" href="mailto:dennismokaya406@gmail.com">Send an email</a></div>
+  <p style="color:#bdc9da;margin-top:22px">+254 713 279 744 · dennismokaya406@gmail.com</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Dennis Mokaya Web Development</span><span>Designed to help ideas move forward.</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>
